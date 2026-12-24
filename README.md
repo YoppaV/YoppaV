@@ -1,4 +1,4 @@
-![Juan Rodríguez. Small tools for the web.](header.jpg)
+![Yoppa V. Curious by default.](header.jpg)
 
 ### [Trial Reels Finder](https://github.com/YoppaV/trial-reels-finder)
 
